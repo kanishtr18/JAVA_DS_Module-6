@@ -1,9 +1,6 @@
 # EX3 Write a program to count the number of digits in an integer.
 
-### Developed by
-**Name:** Kanish TR
 
-**Register Number:** 212224220082
 
 ## AIM:
 To write a Java program to count the number of digits in an integer using recursion.
